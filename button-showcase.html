@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button Design System Showcase - Atomic Designz</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/agency-new-acc707.webflow.css" rel="stylesheet" type="text/css">
+
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 3rem 1rem;
+    }
+
+    .showcase-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .showcase-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .showcase-header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .showcase-header p {
+      color: #666;
+      font-size: 1.2rem;
+    }
+
+    .section {
+      margin-bottom: 4rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #333;
+      border-bottom: 3px solid #667eea;
+      padding-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .button-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .button-demo {
+      padding: 2rem;
+      background: #f8f9fa;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .button-demo h3 {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .dark-bg {
+      background: #1a1a2e;
+      padding: 2rem;
+      border-radius: 12px;
+      margin-top: 2rem;
+    }
+
+    .code-block {
+      background: #f4f4f4;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-top: 1rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.85rem;
+      overflow-x: auto;
+    }
+
+    .feature-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      margin-left: 0.5rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="showcase-container">
+    <div class="showcase-header">
+      <h1>Button Design System</h1>
+      <p>A comprehensive, accessible, and beautiful button system for Atomic Designz</p>
+    </div>
+
+    <!-- VARIANTS SECTION -->
+    <section class="section">
+      <h2 class="section-title">Button Variants</h2>
+      <div class="button-grid">
+        <div class="button-demo">
+          <h3>Primary</h3>
+          <a href="#" class="btn btn-primary btn-large">Primary Button</a>
+          <div class="code-block">.btn-primary</div>
+        </div>
+        <div class="button-demo">
+          <h3>Secondary</h3>
+          <div class="dark-bg">
+            <a href="#" class="btn btn-secondary btn-large">Secondary Button</a>
+          </div>
+          <div class="code-block">.btn-secondary</div>
+        </div>
+        <div class="button-demo">
+          <h3>Outline</h3>
+          <a href="#" class="btn btn-outline btn-large">Outline Button</a>
+          <div class="code-block">.btn-outline</div>
+        </div>
+        <div class="button-demo">
+          <h3>Ghost</h3>
+          <a href="#" class="btn btn-ghost btn-large">Ghost Button</a>
+          <div class="code-block">.btn-ghost</div>
+        </div>
+        <div class="button-demo">
+          <h3>Link</h3>
+          <a href="#" class="btn btn-link">Link Button →</a>
+          <div class="code-block">.btn-link</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIZES SECTION -->
+    <section class="section">
+      <h2 class="section-title">Button Sizes</h2>
+      <div style="display: flex; gap: 2rem; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+        <div style="text-align: center;">
+          <a href="#" class="btn btn-primary btn-small">Small</a>
+          <div class="code-block" style="margin-top: 0.5rem;">.btn-small</div>
+        </div>
+        <div style="text-align: center;">
+          <a href="#" class="btn btn-primary btn-medium">Medium</a>
+          <div class="code-block" style="margin-top: 0.5rem;">.btn-medium</div>
+        </div>
+        <div style="text-align: center;">
+          <a href="#" class="btn btn-primary btn-large">Large</a>
+          <div class="code-block" style="margin-top: 0.5rem;">.btn-large</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGGER ANIMATION SECTION -->
+    <section class="section">
+      <h2 class="section-title">
+        Stagger Animation
+        <span class="feature-badge">✨ PREMIUM</span>
+      </h2>
+      <p style="color: #666; margin-bottom: 2rem;">Hover over these buttons to see the character-by-character animation</p>
+
+      <div class="button-grid">
+        <div class="button-demo">
+          <h3>Primary with Stagger</h3>
+          <a href="#" aria-label="Animated button" class="btn btn-primary btn-large btn-animate-chars">
+            <div class="btn-animate-chars__bg"></div>
+            <span data-button-animate-chars="" class="btn-animate-chars__text">Let's build!</span>
+          </a>
+        </div>
+
+        <div class="button-demo">
+          <h3>Secondary with Stagger</h3>
+          <div class="dark-bg">
+            <a href="#" aria-label="Animated button" class="btn btn-secondary btn-large btn-animate-chars">
+              <div class="btn-animate-chars__bg"></div>
+              <span data-button-animate-chars="" class="btn-animate-chars__text">Learn More</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="button-demo">
+          <h3>Outline with Stagger</h3>
+          <a href="#" aria-label="Animated button" class="btn btn-outline btn-large btn-animate-chars">
+            <div class="btn-animate-chars__bg"></div>
+            <span data-button-animate-chars="" class="btn-animate-chars__text">Get Started</span>
+          </a>
+        </div>
+
+        <div class="button-demo">
+          <h3>Long Text Example</h3>
+          <a href="#" aria-label="Animated button" class="btn btn-primary btn-large btn-animate-chars">
+            <div class="btn-animate-chars__bg"></div>
+            <span data-button-animate-chars="" class="btn-animate-chars__text">Book a free audit now!</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="code-block" style="margin-top: 2rem;">
+&lt;a href="#" class="btn btn-primary btn-large btn-animate-chars"&gt;
+  &lt;div class="btn-animate-chars__bg"&gt;&lt;/div&gt;
+  &lt;span data-button-animate-chars="" class="btn-animate-chars__text"&gt;Let's build!&lt;/span&gt;
+&lt;/a&gt;
+      </div>
+    </section>
+
+    <!-- STATES SECTION -->
+    <section class="section">
+      <h2 class="section-title">Button States</h2>
+      <div class="button-grid">
+        <div class="button-demo">
+          <h3>Normal</h3>
+          <a href="#" class="btn btn-primary btn-large">Normal State</a>
+        </div>
+        <div class="button-demo">
+          <h3>Hover</h3>
+          <a href="#" class="btn btn-primary btn-large" style="transform: scale(1.02);">Hover State</a>
+          <p style="font-size: 0.85rem; color: #666; margin-top: 0.5rem;">Scales to 1.02x</p>
+        </div>
+        <div class="button-demo">
+          <h3>Disabled</h3>
+          <a href="#" class="btn btn-primary btn-large disabled">Disabled State</a>
+          <div class="code-block">.disabled</div>
+        </div>
+        <div class="button-demo">
+          <h3>Loading</h3>
+          <button class="btn btn-primary btn-large loading">Processing...</button>
+          <div class="code-block">.loading</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUTTON GROUPS -->
+    <section class="section">
+      <h2 class="section-title">Button Groups</h2>
+
+      <div style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 1rem; color: #666;">Default (Left-aligned)</h3>
+        <div class="btn-group">
+          <a href="#" class="btn btn-primary">Save Changes</a>
+          <a href="#" class="btn btn-secondary">Cancel</a>
+          <a href="#" class="btn btn-outline">Preview</a>
+        </div>
+      </div>
+
+      <div style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 1rem; color: #666;">Centered</h3>
+        <div class="btn-group btn-group-center">
+          <a href="#" class="btn btn-primary btn-large">Primary Action</a>
+          <a href="#" class="btn btn-secondary btn-large">Secondary Action</a>
+        </div>
+      </div>
+
+      <div style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 1rem; color: #666;">Right-aligned</h3>
+        <div class="btn-group btn-group-end">
+          <a href="#" class="btn btn-ghost">Back</a>
+          <a href="#" class="btn btn-primary">Next</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL-WORLD EXAMPLES -->
+    <section class="section">
+      <h2 class="section-title">Real-World Examples</h2>
+
+      <div style="background: #f8f9fa; padding: 2rem; border-radius: 12px; margin-bottom: 2rem;">
+        <h3 style="color: #333; margin-bottom: 1.5rem;">Hero Section CTA</h3>
+        <div class="btn-group btn-group-center">
+          <a href="#" aria-label="Get started" class="btn btn-primary btn-large btn-animate-chars">
+            <div class="btn-animate-chars__bg"></div>
+            <span data-button-animate-chars="" class="btn-animate-chars__text">Let's build!</span>
+          </a>
+        </div>
+      </div>
+
+      <div style="background: #1a1a2e; padding: 2rem; border-radius: 12px; margin-bottom: 2rem;">
+        <h3 style="color: white; margin-bottom: 1.5rem;">Dark Background Section</h3>
+        <div class="btn-group btn-group-center">
+          <a href="#" aria-label="Book audit" class="btn btn-primary btn-large btn-animate-chars">
+            <div class="btn-animate-chars__bg"></div>
+            <span data-button-animate-chars="" class="btn-animate-chars__text">Book a free audit now!</span>
+          </a>
+          <a href="#" class="btn btn-secondary btn-large">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <div style="text-align: center; margin-top: 4rem; padding-top: 2rem; border-top: 2px solid #e0e0e0;">
+      <p style="color: #666;">
+        Built with ❤️ for <strong>Atomic Designz</strong><br>
+        <a href="BUTTON-DESIGN-SYSTEM.md" style="color: #667eea;">View Documentation →</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Include the button animation script -->
+  <script>
+    function initButtonCharacterStagger() {
+      const offsetIncrement = 0.01;
+      const buttons = document.querySelectorAll('[data-button-animate-chars]');
+
+      buttons.forEach(button => {
+        const text = button.textContent;
+        button.innerHTML = '';
+
+        [...text].forEach((char, index) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          span.style.transitionDelay = `${index * offsetIncrement}s`;
+
+          if (char === ' ') {
+            span.style.whiteSpace = 'pre';
+          }
+
+          button.appendChild(span);
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initButtonCharacterStagger();
+    });
+  </script>
+</body>
+</html>
